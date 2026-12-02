@@ -209,3 +209,4 @@ Create `.github/workflows/test.yml` to automatically run tests on every push to 
 | **Integration Testing (`tests/app.test.ts`)** | **4** | Comprehensive Vitest + Supertest suite converting all `it.todo` stubs into passing tests (2 pts). Covers valid inputs, negatives, invalid types, and edge cases (2 pts). |
 | **Continuous Integration (`test.yml`)** | **6** | Correctly created `.github/workflows/test.yml` triggering on push to any branch (`**`), checking out code, setting up Node.js with caching, installing dependencies with `npm ci`, and running `npm test`. |
 | **Continuous Deployment (`deploy.yml` & Render)** | **6** | Correctly created `.github/workflows/deploy.yml` triggering on `main`, enforcing `needs: test` to guarantee deployment only occurs when tests pass, securely using `RENDER_DEPLOY_HOOK_URL`, and successfully triggering Render Docker deployment. |
+
